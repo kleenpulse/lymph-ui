@@ -1,0 +1,303 @@
+<!doctype html>
+<!-- lymph-ui 1.0.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui -->
+<!-- The Lymph specimen: every surface and component on one page, with neutral content.
+     Open it directly, or serve the folder (bunx serve assets). URL switches: ?theme=light|dark ?modal=open ?sheet=open ?toasts=off
+     The fonts load from ./fonts/ when the six files are there; without them the fallbacks show. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Lymph specimen</title>
+  <link rel="stylesheet" href="./lymph.css" />
+  <script src="./specimen.js"></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="#">
+      <span class="brand-name">Northwind</span>
+      <span class="brand-sub">Operations console</span>
+    </a>
+    <button class="account-button" type="button" popovertarget="account" aria-label="Your account">
+      <span class="avatar avatar-me" aria-hidden="true">JR</span>
+    </button>
+    <nav aria-label="Main">
+      <a href="#" aria-current="page">Dashboard</a>
+      <a href="#">Projects <span class="count">3</span></a>
+      <a href="#">Deploys</a>
+      <a href="#">Alerts <span class="count count-bad">2</span></a>
+      <a href="#">Team</a>
+      <a href="#">Billing</a>
+      <a href="#">Settings</a>
+    </nav>
+    <div class="side-foot" id="account" popover="auto">
+      <div class="person">
+        <span class="avatar avatar-me" aria-hidden="true">JR</span>
+        <div>
+          <div class="person-name">Jo Rivera</div>
+          <div class="person-meta">Platform lead</div>
+        </div>
+      </div>
+      <div class="picker">
+        <span id="theme-label">Theme</span>
+        <div class="seg seg-small" role="group" aria-labelledby="theme-label" data-theme-picker>
+          <button type="button" value="system" aria-pressed="true">System</button>
+          <button type="button" value="light" aria-pressed="false">Light</button>
+          <button type="button" value="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+      <p class="small muted">Signed in 08:12 · session ends 20:12</p>
+      <button class="btn btn-ghost" type="button">Account settings</button>
+      <button class="btn btn-ghost" type="button">Sign out</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+      <div class="banner banner-warn" role="status">Planned maintenance tonight, 22:00 to 23:00 UTC. Deploys are paused during the window.</div>
+
+      <header class="page-head">
+        <div>
+          <div class="crumbs"><a href="#">Northwind</a><span class="crumb-sep">/</span>Dashboard</div>
+          <div class="eyebrow">Production</div>
+          <h1>Dashboard</h1>
+          <p class="lead">Deploys, alerts and the pipeline for every project, at a glance.</p>
+        </div>
+        <div class="page-head-right">
+          <button class="btn btn-quiet" type="button">Export</button>
+          <button class="btn" type="button" data-open="confirm">New deploy</button>
+        </div>
+      </header>
+
+      <div class="tiles">
+        <a class="tile tile-link" href="#">
+          <span class="tile-label">Deploys today</span>
+          <span class="tile-value">18</span>
+          <span class="tile-note">6 more than yesterday</span>
+        </a>
+        <div class="tile">
+          <span class="tile-label">Success rate</span>
+          <span class="tile-value">99.2<span>%</span></span>
+          <span class="tile-note">Last 30 days</span>
+        </div>
+        <a class="tile tile-link tile-bad" href="#">
+          <span class="tile-label">Open alerts</span>
+          <span class="tile-value">2</span>
+          <span class="tile-note">1 needs an owner</span>
+        </a>
+        <a class="tile tile-link tile-signal" href="#">
+          <span class="tile-label">Waiting for your review</span>
+          <span class="tile-value">3</span>
+          <span class="tile-note">Oldest: 2 hours</span>
+        </a>
+      </div>
+
+      <div class="two two-wide-left">
+        <section class="card">
+          <div class="card-head">
+            <h2>Pipeline</h2>
+            <div class="seg" role="tablist" aria-label="Time range">
+              <button type="button" role="tab" aria-selected="true">Live</button>
+              <button type="button" role="tab" aria-selected="false">Last 24 hours <span>42</span></button>
+              <button type="button" role="tab" aria-selected="false">Last 7 days</button>
+            </div>
+          </div>
+          <div class="viewfinder dot-grid">
+            <svg viewBox="0 0 640 300" role="img" aria-label="Pipeline: build, test, staging, then production. The path to production is live.">
+              <path class="draw-line" d="M150 90 H250" />
+              <path class="draw-line draw-line-live" d="M370 90 H460 V200 H500" />
+              <path class="draw-line draw-line-bad" d="M310 120 V200 H250" />
+              <rect class="draw-box" x="40" y="60" width="110" height="60" />
+              <text class="draw-label" x="56" y="88">Build</text>
+              <text class="draw-sub" x="56" y="106">4f2a1c</text>
+              <rect class="draw-box" x="250" y="60" width="120" height="60" />
+              <text class="draw-label" x="266" y="88">Test</text>
+              <text class="draw-sub" x="266" y="106">312 passed</text>
+              <rect class="draw-box" x="130" y="170" width="120" height="60" />
+              <text class="draw-label" x="146" y="198">Staging</text>
+              <text class="draw-sub" x="146" y="216">rolled back</text>
+              <rect class="draw-box draw-box-sel" x="500" y="170" width="110" height="60" />
+              <text class="draw-label" x="516" y="198">Production</text>
+              <text class="draw-sub" x="516" y="216">live</text>
+            </svg>
+            <div class="viewfinder-tools">
+              <button class="btn-icon" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+              <button class="btn-icon" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+            </div>
+            <div class="viewfinder-legend">
+              <span><span class="dot dot-off" aria-hidden="true"></span>Done</span>
+              <span><span class="dot dot-live" aria-hidden="true"></span>Live</span>
+              <span><span class="dot dot-bad" aria-hidden="true"></span>Rolled back</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Activity</h2><a class="small" href="#">All activity</a></div>
+          <ol class="timeline">
+            <li class="timeline-live">Deploy <span class="mono">4f2a1c</span> is rolling out to production<time>09:41</time></li>
+            <li>Maya Chen approved the release notes<time>09:30</time></li>
+            <li class="timeline-bad">Staging rolled back after a failed health check<time>09:12</time></li>
+            <li>Sam Okoro joined the payments project<time>08:55</time></li>
+            <li>Nightly backup finished in 14 minutes<time>03:14</time></li>
+          </ol>
+        </section>
+      </div>
+
+      <div class="two">
+        <section class="card">
+          <div class="card-head"><h2>Controls</h2></div>
+          <div class="row">
+            <button class="btn" type="button">Deploy</button>
+            <button class="btn btn-quiet" type="button">Preview</button>
+            <button class="btn btn-danger" type="button">Roll back</button>
+            <button class="btn btn-small btn-quiet" type="button">Small</button>
+            <button class="btn" type="button" disabled>Disabled</button>
+            <button class="linklike" type="button">Link-like</button>
+          </div>
+          <h3>Fields</h3>
+          <div class="form">
+            <label class="field">Project name
+              <input type="text" placeholder="payments-api" />
+            </label>
+            <div class="field-row">
+              <label class="field">Region
+                <select>
+                  <option>eu-west-2</option>
+                  <option>us-east-1</option>
+                </select>
+              </label>
+              <label class="field">Replicas
+                <input type="number" value="3" />
+              </label>
+            </div>
+            <label class="field">Release notes
+              <textarea placeholder="What changed, in a sentence or two"></textarea>
+              <span class="field-help">Shown to the team in the deploy log.</span>
+            </label>
+            <label class="check"><input type="checkbox" checked /> Notify the team</label>
+            <label class="check"><input class="switch" type="checkbox" role="switch" /> Auto-deploy on merge</label>
+          </div>
+          <h3>Chips</h3>
+          <div class="chips">
+            <button class="chip" type="button" aria-pressed="true">Production <b>12</b></button>
+            <button class="chip" type="button" aria-pressed="false">Staging <b>4</b></button>
+            <button class="chip" type="button" aria-pressed="false">Preview</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Status</h2></div>
+          <div class="row">
+            <span class="pill pill-ok"><span class="dot dot-ok" aria-hidden="true"></span>Healthy</span>
+            <span class="pill pill-warn"><span class="dot dot-warn" aria-hidden="true"></span>Degraded</span>
+            <span class="pill pill-bad"><span class="dot dot-bad" aria-hidden="true"></span>Down</span>
+            <span class="pill pill-off"><span class="dot dot-off" aria-hidden="true"></span>Paused</span>
+          </div>
+          <h3>Tags</h3>
+          <div class="row">
+            <span class="tag">Owner</span>
+            <span class="tag tag-signal">Yours</span>
+            <span class="tag tag-inverse">Admin</span>
+            <span class="tag tag-ok">Passed</span>
+            <span class="tag tag-warn">Flaky</span>
+            <span class="tag tag-bad">Failed</span>
+          </div>
+          <h3>Disk usage</h3>
+          <div class="ruler">
+            <div class="ruler-track">
+              <div class="ruler-fill" data-at="62"></div>
+              <span class="ruler-mark ruler-mark-warn" data-at="80" title="Warning at 400 GB"></span>
+            </div>
+            <div class="ruler-legend"><span>0 GB</span><span data-at="80">400 GB, warning</span><span class="end">500 GB</span></div>
+          </div>
+          <div class="callout"><strong>Heads up</strong>Usage is reported every five minutes.</div>
+          <div class="callout callout-warn"><strong>Certificate expires in 9 days</strong>Renew it before 30 December.</div>
+          <div class="callout callout-bad"><strong>Backup failed</strong>The last two runs timed out. Check the storage credentials.</div>
+          <div class="empty">No scheduled jobs yet.</div>
+          <h3>Loading</h3>
+          <div class="skeletons" aria-hidden="true">
+            <span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span>
+          </div>
+        </section>
+      </div>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Recent deploys</h2>
+          <input class="search" type="search" placeholder="Search deploys" aria-label="Search deploys" />
+        </div>
+        <div class="table-scroll">
+          <table class="table">
+            <thead>
+              <tr><th>Deploy</th><th>Project</th><th>Status</th><th>By</th><th class="num">Duration <span>minutes</span></th></tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="mono">4f2a1c</span></td><td>payments-api</td><td><span class="pill pill-ok"><span class="dot dot-ok" aria-hidden="true"></span>Live</span></td><td>Jo Rivera</td><td class="num">4.2</td></tr>
+              <tr><td><span class="mono">9be310</span></td><td>web-storefront</td><td><span class="pill pill-bad"><span class="dot dot-bad" aria-hidden="true"></span>Rolled back</span></td><td>Sam Okoro</td><td class="num">6.8</td></tr>
+              <tr><td><span class="mono">c07d55</span></td><td>search-indexer</td><td><span class="pill pill-warn"><span class="dot dot-warn" aria-hidden="true"></span>Slow</span></td><td>Maya Chen</td><td class="num">12.1</td></tr>
+              <tr><td><span class="mono">a19e02</span></td><td>auth-gateway</td><td><span class="pill pill-off"><span class="dot dot-off" aria-hidden="true"></span>Queued</span></td><td>Lena Novák</td><td class="num">–</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <span class="muted">1 to 4 of 128</span>
+          <button class="btn btn-quiet" type="button" disabled>Back</button>
+          <button class="btn btn-quiet" type="button">Next</button>
+        </div>
+      </section>
+
+      <div class="two">
+        <section class="card">
+          <div class="card-head"><h2>payments-api</h2><span class="tag tag-signal">Yours</span></div>
+          <dl class="facts">
+            <div class="fact"><dt>Repository</dt><dd><span class="mono">northwind/payments-api</span></dd></div>
+            <div class="fact"><dt>Last deploy</dt><dd>Today, 09:41</dd></div>
+            <div class="fact"><dt>Environments</dt><dd>3</dd></div>
+            <div class="fact"><dt>Monthly cost</dt><dd>$1,284</dd></div>
+          </dl>
+          <h3>Environments</h3>
+          <div class="minis">
+            <button class="mini" type="button" aria-pressed="true"><span class="mini-name"><span class="dot dot-ok" aria-hidden="true"></span>Production</span><span class="mini-meta">3 replicas, healthy</span></button>
+            <button class="mini" type="button" aria-pressed="false"><span class="mini-name"><span class="dot dot-bad" aria-hidden="true"></span>Staging</span><span class="mini-meta">Rolled back</span></button>
+            <button class="mini" type="button" aria-pressed="false"><span class="mini-name"><span class="dot dot-off" aria-hidden="true"></span>Preview</span><span class="mini-meta">Paused</span></button>
+          </div>
+        </section>
+        <section class="card">
+          <div class="card-head"><h2>Team</h2><button class="btn btn-quiet btn-small" type="button">Invite</button></div>
+          <ul class="list">
+            <li><a class="list-main" href="#">Jo Rivera</a><div class="small muted">Platform lead</div><span class="tag tag-signal">You</span></li>
+            <li><a class="list-main" href="#">Maya Chen</a><div class="small muted">Release manager</div><span class="tag tag-inverse">Admin</span></li>
+            <li><a class="list-main" href="#">Sam Okoro</a><div class="small muted">Backend engineer</div><span class="tag">Member</span></li>
+            <li><a class="list-main" href="#">Lena Novák</a><div class="small muted">Site reliability</div><span class="tag">Member</span></li>
+          </ul>
+          <h3>Code</h3>
+          <pre class="code-box">bun run deploy --env production --tag 4f2a1c</pre>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div class="modal-back" id="confirm" hidden>
+  <div class="modal modal-narrow" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <h2 id="confirm-title">Deploy to production?</h2>
+    <p class="muted">Build <span class="mono">4f2a1c</span> replaces the live version of payments-api. You can roll back for 24 hours.</p>
+    <label class="field">Reason
+      <input type="text" placeholder="Fixes the refund rounding issue" />
+    </label>
+    <div class="callout callout-warn"><strong>Deploys are paused at 22:00</strong>This one should finish well before.</div>
+    <div class="modal-foot">
+      <button class="btn btn-quiet" type="button" data-close>Cancel</button>
+      <button class="btn" type="button" data-close>Deploy</button>
+    </div>
+  </div>
+</div>
+
+<div class="toasts" aria-live="polite">
+  <div class="toast toast-bad">Staging rolled back: the health check failed twice.</div>
+  <div class="toast">Deploy 4f2a1c is live on production.</div>
+</div>
+</body>
+</html>
