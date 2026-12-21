@@ -295,6 +295,7 @@ The plain callout is neutral: it informs, and information is not the signal. Eve
 - Fields are wells, recessed in both themes. A field's edge is only about 1.4:1 against its surface, so **every field has a visible label** above it, and the 2px teal focus ring is always there.
 - On focus a field steps up to the tile's fill.
 - The select draws its own chevron with two gradients; `appearance: none`.
+- The open list of a select is styled where the browser allows it (`@supports (appearance: base-select)`, Chromium today): a float with the tile fill, a `--rim-strong` edge and `--shadow-float`; the chosen option lit like the active nav item, with its teal square (`option::checkmark`); option group titles as micro-labels; disabled options in `--ink-3`; 44px options on touch screens. Other browsers draw their own list, and the shut field looks the same in both. Keep native `<select>`, `<optgroup>` and `<option>` markup: no custom listbox is needed, and the browser's keyboard and screen reader handling stay.
 - Checkboxes and radios are native, tinted with `accent-color: var(--primary)`. They are the one place a curve may survive (a native radio).
 - Inside `.form` and `.modal`, text fields and selects take the full width.
 

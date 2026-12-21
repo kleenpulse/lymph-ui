@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lymph-ui 1.1.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui -->
+<!-- lymph-ui 1.2.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui -->
 <!-- The Lymph specimen: every surface and component on one page, with neutral content.
      Open it directly, or serve the folder (bunx serve assets). URL switches: ?theme=light|dark ?modal=open ?sheet=open ?toasts=off
      The fonts load from ./fonts/ when the six files are there; without them the fallbacks show. -->
@@ -164,8 +164,14 @@
             <div class="field-row">
               <label class="field">Region
                 <select>
-                  <option>eu-west-2</option>
-                  <option>us-east-1</option>
+                  <optgroup label="Europe">
+                    <option>eu-west-2</option>
+                    <option>eu-central-1</option>
+                  </optgroup>
+                  <optgroup label="Americas">
+                    <option>us-east-1</option>
+                    <option disabled>sa-east-1 (full)</option>
+                  </optgroup>
                 </select>
               </label>
               <label class="field">Replicas

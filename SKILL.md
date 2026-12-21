@@ -4,7 +4,7 @@ description: Build or restyle web UI in Lymph, a lit-graphite bento design syste
 license: MIT
 metadata:
   author: Vxrcel
-  version: "1.1.0"
+  version: "1.2.0"
   repository: https://github.com/kleenpulse/lymph-ui
 ---
 

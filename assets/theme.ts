@@ -1,4 +1,4 @@
-/*! lymph-ui 1.1.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
+/*! lymph-ui 1.2.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
 // The app follows the device's light or dark setting unless the person chose one. The choice is kept in
 // this browser. `data-theme` on <html> is `light`, `dark` or absent; absent means "follow the device", and
 // CSS resolves it through `color-scheme: light dark` and `light-dark()` (lymph.css).

@@ -1,4 +1,4 @@
-/*! lymph-ui 1.1.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
+/*! lymph-ui 1.2.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
 // The specimen's only script. A classic script (not a module) so the page also opens from file://.
 // In an app, use theme.ts and SegTabs.tsx instead; this is the same logic without React.
 //
