@@ -1,4 +1,4 @@
-/*! lymph-ui 1.0.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
+/*! lymph-ui 1.1.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
 // Motion tabs for React: a row of tabs (or pressed toggles) whose lit pill slides to the chosen one on a
 // spring. No animation library: the component measures the chosen button and writes its place into two
 // custom properties on the track; `.seg[data-pill]::before` in lymph.css draws the pill and slides it.

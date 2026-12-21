@@ -25,7 +25,7 @@ It rests on eight decisions:
 5. State colours only on states, always beside a word.
 6. Selected is lit, not coloured.
 7. One signature: an engraved viewfinder around a view of a machine or a canvas.
-8. Three faces (Figtree, Mozilla Text, Cascadia Code), three weights, tabular numerals.
+8. Three faces (Figtree for headings and big text, Public Sans for text and labels, Cascadia Code for data), three weights, tabular numerals.
 
 ## What it does
 

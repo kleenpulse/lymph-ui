@@ -1,4 +1,4 @@
-/*! lymph-ui 1.0.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
+/*! lymph-ui 1.1.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
 // Lymph's rules, checked on every stylesheet and component: square corners everywhere, colours only in
 // the token block, no colour literal in a component, and one signal hue.
 //

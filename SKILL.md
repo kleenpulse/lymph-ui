@@ -1,10 +1,10 @@
 ---
 name: lymph-ui
-description: Build or restyle web UI in Lymph, a lit-graphite bento design system - square tiles floating on a deep near-black ground, lit from the top left so each 1px rim catches the light, engraved windows, raised controls, wells for fields, and one teal signal colour. Dark is native; a daylight light theme mirrors it with white tiles and soft shadows. Plain CSS with light-dark() tokens, no framework (sits beside Tailwind v4 if present), plus an optional React SegTabs with a spring-sliding pill and a System/Light/Dark theme picker. Ships a paste-ready stylesheet, self-hosted Figtree, Mozilla Text and Cascadia Code, a theme script that runs before first paint under a strict CSP, a computed contrast table, a specimen page, and a bun test that fails on any corner radius, any colour outside the token block, or a second accent hue. Use when the user says "/lymph-ui", "Lymph design system", "use Lymph", "lit graphite", "dark bento dashboard", "graphite bento UI", "square corners, one teal accent", "make it look like a dark ops console", "engraved panels", "bento grid admin panel", "dark dashboard with a light theme too", "sliding pill tabs without framer motion", or asks for an admin panel, ops console, monitoring dashboard or internal tool that should look dark, precise and calm.
+description: Build or restyle web UI in Lymph, a lit-graphite bento design system - square tiles floating on a deep near-black ground, lit from the top left so each 1px rim catches the light, engraved windows, raised controls, wells for fields, and one teal signal colour. Dark is native; a daylight light theme mirrors it with white tiles and soft shadows. Plain CSS with light-dark() tokens, no framework (sits beside Tailwind v4 if present), plus an optional React SegTabs with a spring-sliding pill and a System/Light/Dark theme picker. Ships a paste-ready stylesheet, self-hosted Figtree, Public Sans and Cascadia Code, a theme script that runs before first paint under a strict CSP, a computed contrast table, a specimen page, and a bun test that fails on any corner radius, any colour outside the token block, or a second accent hue. Use when the user says "/lymph-ui", "Lymph design system", "use Lymph", "lit graphite", "dark bento dashboard", "graphite bento UI", "square corners, one teal accent", "make it look like a dark ops console", "engraved panels", "bento grid admin panel", "dark dashboard with a light theme too", "sliding pill tabs without framer motion", or asks for an admin panel, ops console, monitoring dashboard or internal tool that should look dark, precise and calm.
 license: MIT
 metadata:
   author: Vxrcel
-  version: "1.0.0"
+  version: "1.1.0"
   repository: https://github.com/kleenpulse/lymph-ui
 ---
 
@@ -42,7 +42,7 @@ Tailwind is not a reason to refuse. The CSS is plain and sits beside Tailwind v4
 5. **States sit behind words.** Ok, warn and bad appear only on states, and always beside a word that names the state.
 6. **Selected is lit, not teal.** The active nav item, tab and chip take the raised fill and a strong rim. Teal adds at most a dot.
 7. **One signature: the viewfinder.** Where the app shows a view of a machine or a canvas, that view sits inside an engraved window with three square marks in its corner. Nowhere else.
-8. **Three faces, three weights.** Figtree for display, Mozilla Text for body, Cascadia Code for data (ligatures off). Weights 400, 500 and 600. Tabular numerals. Nothing under 11px; the 11px micro-labels are uppercase and tracked.
+8. **Three faces, three weights.** Figtree for headings and big text only (`h1` to `h3`, and anything at 18px or more: wordmark, KPI numerals). Public Sans for everything else: body, labels, micro-labels, buttons, nav, tabs, chips. Cascadia Code for data (ligatures off). Weights 400, 500 and 600. Tabular numerals. Nothing under 11px; the 11px micro-labels are uppercase and tracked.
 
 ### Surfaces
 

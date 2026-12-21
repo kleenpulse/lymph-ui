@@ -68,20 +68,22 @@ Then `bg-tile text-ink-2` is fine, and the theme still flips with `light-dark()`
 
 ## Fonts
 
-Three faces, served by the app and never fetched from another site at run time: **Figtree** for display (titles, numerals, buttons, nav, tabs, chips, labels), **Mozilla Text** for body (everything read as prose), **Cascadia Code** for data (ids, hashes, paths, ports, commands). Only weights 400, 500 and 600 are used.
+Three faces, served by the app and never fetched from another site at run time: **Figtree** for headings and big text (`h1` to `h3`, and anything set at 18px or more: wordmark, KPI numerals, big values), **Public Sans** for everything else (body, labels, micro-labels, buttons, nav, tabs, chips, field labels, item names), **Cascadia Code** for data (ids, hashes, paths, ports, commands). Only weights 400, 500 and 600 are used.
+
+**Public Sans stands in for Untitled Sans.** Lymph's text face was drawn for Untitled Sans (Klim Type Foundry), a paid typeface. Public Sans (OFL) is the free face closest to it in measurement: set at 100px, the same sentence is 3714 wide against Untitled Sans's 3710, with an x-height of 52 against 51 and a cap height of 73 against 72. If you hold an Untitled Sans web licence, self-host its files the same way and put it first: `--font-body: "Untitled Sans", "Public Sans", "Segoe UI", system-ui, sans-serif;`. Never ship Untitled Sans files in a public repo.
 
 Get the variable files from Fontsource, copy them next to the CSS, and remove the packages again:
 
 ```sh
-bun add -d @fontsource-variable/figtree @fontsource-variable/mozilla-text @fontsource-variable/cascadia-code
+bun add -d @fontsource-variable/figtree @fontsource-variable/public-sans @fontsource-variable/cascadia-code
 mkdir -p styles/fonts
 cp node_modules/@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2                 styles/fonts/
 cp node_modules/@fontsource-variable/figtree/files/figtree-latin-ext-wght-normal.woff2             styles/fonts/
-cp node_modules/@fontsource-variable/mozilla-text/files/mozilla-text-latin-wght-normal.woff2       styles/fonts/
-cp node_modules/@fontsource-variable/mozilla-text/files/mozilla-text-latin-ext-wght-normal.woff2   styles/fonts/
+cp node_modules/@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2         styles/fonts/
+cp node_modules/@fontsource-variable/public-sans/files/public-sans-latin-ext-wght-normal.woff2     styles/fonts/
 cp node_modules/@fontsource-variable/cascadia-code/files/cascadia-code-latin-wght-normal.woff2     styles/fonts/
 cp node_modules/@fontsource-variable/cascadia-code/files/cascadia-code-latin-ext-wght-normal.woff2 styles/fonts/
-bun remove @fontsource-variable/figtree @fontsource-variable/mozilla-text @fontsource-variable/cascadia-code
+bun remove @fontsource-variable/figtree @fontsource-variable/public-sans @fontsource-variable/cascadia-code
 ```
 
 - **Ship Latin Extended too.** People's names carry accents, and a fallback glyph in the middle of a name looks like a bug.
@@ -104,8 +106,8 @@ Type rules that the CSS already applies, and that new rules must keep:
 | Panel title `.modal h2` | display | 20px | 600 | -0.01em | 1.2 |
 | Section title `h2` | display | 17px | 600 | -0.005em | 1.25 |
 | Sub-heading `h3` | display | 14px | 600 | 0 | 1.3 |
-| Control label | display | 13.5px (nav 14px) | 600 | 0 | 1 |
-| Micro-label `.eyebrow`, `.tile-label`, `th` | display | 11px | 600 | +0.12em, uppercase | 1.2 |
+| Control label | body | 13.5px (nav 14px) | 600 | 0 | 1 |
+| Micro-label `.eyebrow`, `.tile-label`, `th` | body | 11px | 600 | +0.12em, uppercase | 1.2 |
 | Lead `.lead` | body | 15.5px | 400 | 0 | 1.55 |
 | Body | body | 14.5px | 400 | 0 | 1.55 |
 | Small `.small` | body | 13px | 400 | 0 | 1.5 |

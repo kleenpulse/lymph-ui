@@ -1,4 +1,4 @@
-/*! lymph-ui 1.0.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
+/*! lymph-ui 1.1.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
 /*
  * Lymph: lit-graphite bento. Square tiles on a deep ground, lit from the top left; one teal signal.
  * Dark is the native mode; the light theme (Daylight) is the same room with the lights on.
@@ -22,7 +22,7 @@
   color-scheme: light dark;
 
   /* Where these tokens come from. A production build strips comments and keeps this. It styles nothing. */
-  --lymph-ui: "1.0.0 github.com/kleenpulse/lymph-ui";
+  --lymph-ui: "1.1.0 github.com/kleenpulse/lymph-ui";
 
   /* Surfaces, from low to high. light-dark(LIGHT, DARK). Tile against ground: 1.18 light, 1.08 dark
      (in dark the rims draw the tiles). */
@@ -92,7 +92,7 @@
 
   /* Type */
   --font-display: "Figtree", "Segoe UI", system-ui, sans-serif;
-  --font-body:    "Mozilla Text", "Segoe UI", system-ui, sans-serif;
+  --font-body:    "Public Sans", "Segoe UI", system-ui, sans-serif;
   --font-mono:    "Cascadia Code", ui-monospace, "SF Mono", Consolas, monospace;
 
   /* Shape and space. Square: no corner radius anywhere. */
@@ -178,7 +178,7 @@ button { -webkit-tap-highlight-color: transparent; }
 /* Micro-label with a leading square dot */
 .eyebrow, .tile-label {
   display: inline-flex; align-items: center; gap: 8px;
-  font-family: var(--font-display); font-size: 11px; font-weight: 600; line-height: 1.2;
+  font-family: var(--font-body); font-size: 11px; font-weight: 600; line-height: 1.2;
   letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
 }
 .eyebrow { margin-bottom: 8px; }
@@ -323,7 +323,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .draw-line-sel { stroke: var(--ink); stroke-width: 3.4; }
 .draw-box { fill: var(--tile); stroke: var(--rim-strong); stroke-width: 1.2; }
 .draw-box-sel { stroke: var(--signal); stroke-width: 3; }
-.draw-label { font-family: var(--font-display); font-size: 13px; font-weight: 600; fill: var(--ink); }
+.draw-label { font-family: var(--font-body); font-size: 13px; font-weight: 600; fill: var(--ink); }
 .draw-sub { font-family: var(--font-mono); font-size: 11px; font-variant-ligatures: none; fill: var(--ink-3); }
 
 /* ── Shell (1024px and wider): a rail tile floating on the ground, the content beside it ── */
@@ -352,7 +352,7 @@ button { -webkit-tap-highlight-color: transparent; }
   position: relative;
   display: flex; justify-content: space-between; align-items: center; gap: 10px;
   min-height: 38px; padding: 0 10px 0 26px;
-  font-family: var(--font-display); font-size: 14px; font-weight: 600;
+  font-family: var(--font-body); font-size: 14px; font-weight: 600;
   color: var(--ink-2); text-decoration: none;
   transition: color var(--dur-1) var(--ease-out), background-color var(--dur-1) var(--ease-out);
 }
@@ -370,7 +370,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .count {
   display: inline-grid; place-items: center; min-width: 22px; height: 20px; padding: 0 6px;
   background: var(--primary); color: var(--on-primary);
-  font-family: var(--font-display); font-size: 11.5px; font-weight: 600; font-variant-numeric: tabular-nums;
+  font-family: var(--font-body); font-size: 11.5px; font-weight: 600; font-variant-numeric: tabular-nums;
 }
 .count-bad { background: var(--bad); color: var(--on-bad); }
 /* The rail's foot: the account, the pickers, sign out. A popover under 1024px. */
@@ -455,7 +455,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .pill {
   display: inline-flex; align-items: center; gap: 7px;
   height: 28px; padding: 0 12px 0 10px; border: 1px solid;
-  font-family: var(--font-display); font-size: 12.5px; font-weight: 600; white-space: nowrap;
+  font-family: var(--font-body); font-size: 12.5px; font-weight: 600; white-space: nowrap;
 }
 .pill-ok   { background: var(--ok-soft);   border-color: var(--ok-line);   color: var(--ok); }
 .pill-warn { background: var(--warn-soft); border-color: var(--warn-line); color: var(--warn); }
@@ -464,7 +464,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .tag {
   display: inline-flex; align-items: center; height: 22px; padding: 0 8px;
   background: var(--raised); box-shadow: inset 0 0 0 1px var(--rim);
-  font-family: var(--font-display); font-size: 11px; font-weight: 600; letter-spacing: 0.04em;
+  font-family: var(--font-body); font-size: 11px; font-weight: 600; letter-spacing: 0.04em;
   color: var(--ink-2); white-space: nowrap;
 }
 .tag-signal  { background: var(--signal-soft); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--signal) 30%, transparent); color: var(--signal-ink); }
@@ -478,7 +478,7 @@ button { -webkit-tap-highlight-color: transparent; }
   display: inline-grid; place-items: center; flex: none;
   width: 32px; height: 32px;
   background: var(--raised); box-shadow: inset 0 0 0 1px var(--rim-strong), var(--shadow-raised);
-  font-family: var(--font-display); font-size: 12px; font-weight: 600; color: var(--ink-2);
+  font-family: var(--font-body); font-size: 12px; font-weight: 600; color: var(--ink-2);
 }
 .avatar-me { /* yours: teal, ringed */
   background: var(--primary); color: var(--on-primary);
@@ -504,7 +504,7 @@ a.list-main:hover { text-decoration: underline; text-decoration-color: var(--sig
 /* The head is one well bar */
 .table th {
   padding: 9px 12px; text-align: left; white-space: nowrap; background: var(--well);
-  font-family: var(--font-display); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-2);
+  font-family: var(--font-body); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-2);
 }
 .table th span {
   display: block; white-space: normal;
@@ -531,7 +531,7 @@ a.list-main:hover { text-decoration: underline; text-decoration-color: var(--sig
   background: var(--raised); border: 1px solid var(--rim); box-shadow: var(--shadow-raised);
 }
 .mini.on, .mini[aria-pressed="true"] { border-color: var(--rim-strong); box-shadow: inset 0 0 0 1px var(--rim-strong), var(--shadow-raised); }
-.mini-name { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-weight: 600; }
+.mini-name { display: flex; align-items: center; gap: 8px; font-family: var(--font-body); font-weight: 600; }
 .mini-meta { font-size: 12.5px; color: var(--ink-3); }
 
 /* A timeline: a square dot per entry on a hairline */
@@ -578,7 +578,7 @@ a.list-main:hover { text-decoration: underline; text-decoration-color: var(--sig
   font-size: 14px; color: var(--ink);
 }
 .callout::before { content: ""; position: absolute; left: 14px; top: 19px; width: 8px; height: 8px; background: var(--ink-3); }
-.callout strong { display: block; margin-bottom: 2px; font-family: var(--font-display); font-weight: 600; color: var(--ink); }
+.callout strong { display: block; margin-bottom: 2px; font-family: var(--font-body); font-weight: 600; color: var(--ink); }
 .callout-warn { background: var(--warn-soft); border-color: var(--warn-line); }
 .callout-warn::before { background: var(--warn); }
 .callout-bad { background: var(--bad-soft); border-color: var(--bad-line); }
@@ -598,7 +598,7 @@ a.list-main:hover { text-decoration: underline; text-decoration-color: var(--sig
   min-height: 36px; padding: 0 16px;
   border: 1px solid transparent;
   background: var(--primary); color: var(--on-primary);
-  font-family: var(--font-display); font-size: 13.5px; font-weight: 600; line-height: 1; white-space: nowrap; text-decoration: none;
+  font-family: var(--font-body); font-size: 13.5px; font-weight: 600; line-height: 1; white-space: nowrap; text-decoration: none;
   cursor: pointer;
   outline: 1px solid var(--rim-strong); outline-offset: 3px; /* the double ring */
   box-shadow: inset 0 1px 0 var(--sheen), 0 1px 2px var(--drop-1);
@@ -622,7 +622,7 @@ a.list-main:hover { text-decoration: underline; text-decoration-color: var(--sig
 .btn-icon {
   display: inline-grid; place-items: center; flex: none; width: 36px; height: 36px; padding: 0; cursor: pointer;
   background: var(--raised); border: 1px solid var(--rim-strong); box-shadow: var(--shadow-raised);
-  font-family: var(--font-display); font-size: 17px; font-weight: 600; line-height: 1; color: var(--ink);
+  font-family: var(--font-body); font-size: 17px; font-weight: 600; line-height: 1; color: var(--ink);
   transition: background-color var(--dur-1) var(--ease-out), transform var(--dur-1) var(--ease-out);
 }
 .btn-icon:hover { background: var(--raised-hover); }
@@ -664,7 +664,7 @@ input[type="checkbox"], input[type="radio"] {
   border: 0; box-shadow: none; background: none; accent-color: var(--primary);
 }
 /* A labelled field: the label above, the field, a help line or an error under it */
-.field { display: grid; gap: 6px; font-family: var(--font-display); font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.field { display: grid; gap: 6px; font-family: var(--font-body); font-size: 13px; font-weight: 600; color: var(--ink-2); }
 .field-help { font-family: var(--font-body); font-size: 12.5px; font-weight: 400; color: var(--ink-2); }
 .field-bad { margin: 0; font-family: var(--font-body); font-size: 13px; font-weight: 400; color: var(--bad); }
 .check { display: flex; align-items: center; gap: 8px; font-family: var(--font-body); font-size: 14px; font-weight: 400; color: var(--ink); }
@@ -672,7 +672,7 @@ input[type="checkbox"], input[type="radio"] {
 .form input:not([type="checkbox"], [type="radio"]), .form select,
 .modal input:not([type="checkbox"], [type="radio"]), .modal select { width: 100%; }
 .form fieldset, .modal fieldset { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-width: 0; margin: 0; padding: 10px 14px 12px; border: 1px solid var(--rim); }
-.form legend, .modal legend { padding: 0 6px; font-family: var(--font-display); font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.form legend, .modal legend { padding: 0 6px; font-family: var(--font-body); font-size: 13px; font-weight: 600; color: var(--ink-2); }
 .field-row { display: grid; grid-template-columns: 1fr 120px; gap: 12px; }
 .field-row-even { grid-template-columns: 1fr 1fr; }
 /* A search box above a list */
@@ -697,7 +697,7 @@ input.switch:checked::before { transform: translateX(16px); }
 .seg::-webkit-scrollbar { display: none; }
 .seg button {
   min-height: 32px; padding: 0 14px; border: 0; background: transparent; cursor: pointer;
-  font-family: var(--font-display); font-size: 13.5px; font-weight: 600; color: var(--ink-2); white-space: nowrap;
+  font-family: var(--font-body); font-size: 13.5px; font-weight: 600; color: var(--ink-2); white-space: nowrap;
   transition: color var(--dur-1) var(--ease-out), background-color var(--dur-1) var(--ease-out);
 }
 .seg button:hover { color: var(--ink); }
@@ -734,7 +734,7 @@ input.switch:checked::before { transform: translateX(16px); }
 .chip {
   display: inline-flex; align-items: center; gap: 8px; min-height: 34px; padding: 0 12px;
   background: var(--raised); border: 1px solid var(--rim); box-shadow: var(--shadow-raised);
-  font-family: var(--font-display); font-size: 13px; font-weight: 600; color: var(--ink-2); cursor: pointer;
+  font-family: var(--font-body); font-size: 13px; font-weight: 600; color: var(--ink-2); cursor: pointer;
   transition: color var(--dur-1) var(--ease-out), border-color var(--dur-1) var(--ease-out);
 }
 .chip:has(> b) { padding-right: 6px; }

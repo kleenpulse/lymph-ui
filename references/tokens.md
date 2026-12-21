@@ -111,7 +111,7 @@ One geometry for both themes. Only the colours inside them change.
 | Token | Value |
 |---|---|
 | `--font-display` | `"Figtree", "Segoe UI", system-ui, sans-serif` |
-| `--font-body` | `"Mozilla Text", "Segoe UI", system-ui, sans-serif` |
+| `--font-body` | `"Public Sans", "Segoe UI", system-ui, sans-serif` |
 | `--font-mono` | `"Cascadia Code", ui-monospace, "SF Mono", Consolas, monospace` |
 | `--gap` | `8px`: between tiles, at every width |
 | `--pad` | `22px` inside a tile; 16px under 768px, 14px under 480px |
