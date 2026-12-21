@@ -120,7 +120,7 @@ The head sits on the bare ground. The tiles below carry the structure. It stacks
 <div class="actions"> … </div>               <!-- a column of buttons, left aligned -->
 ```
 
-Cards are 8px apart, like tiles. Do not widen the gap to "give it air": the air is inside the tiles (`--pad`, 22px). `.two` becomes one column under 1280px. A card is a size container: under 440px of its own width, `.facts` go to one column and `.card-head` wraps.
+Cards are 8px apart, like tiles. Do not widen the gap to "give it air": the air is inside the tiles (`--pad`, 22px). The cards in a `.two` row share one height, so their bottoms line up; in a `.stack` column the last card grows to meet the row's bottom. A sticky card placed straight in a `.two` row needs `align-self: start`, or it fills the row and has no room to stick. `.two` becomes one column under 1280px. A card is a size container: under 440px of its own width, `.facts` go to one column and `.card-head` wraps.
 
 ## Bento tiles
 

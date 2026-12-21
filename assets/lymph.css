@@ -1,4 +1,4 @@
-/*! lymph-ui 1.2.0 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
+/*! lymph-ui 1.2.1 | (c) 2026 Vxrcel | MIT | https://github.com/kleenpulse/lymph-ui */
 /*
  * Lymph: lit-graphite bento. Square tiles on a deep ground, lit from the top left; one teal signal.
  * Dark is the native mode; the light theme (Daylight) is the same room with the lights on.
@@ -22,7 +22,7 @@
   color-scheme: light dark;
 
   /* Where these tokens come from. A production build strips comments and keeps this. It styles nothing. */
-  --lymph-ui: "1.2.0 github.com/kleenpulse/lymph-ui";
+  --lymph-ui: "1.2.1 github.com/kleenpulse/lymph-ui";
 
   /* Surfaces, from low to high. light-dark(LIGHT, DARK). Tile against ground: 1.18 light, 1.08 dark
      (in dark the rims draw the tiles). */
@@ -405,8 +405,9 @@ button { -webkit-tap-highlight-color: transparent; }
 .card-head h2 { font-size: 17px; }
 .card-head .seg, .card-head .search { margin: 0; }
 .stack { display: flex; flex-direction: column; min-width: 0; }
-.stack > .card:last-child { margin-bottom: 0; }
-.two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: start; margin-bottom: var(--gap); }
+.stack > .card:last-child { margin-bottom: 0; flex-grow: 1; } /* in a .two row, the column's last card reaches the row's bottom */
+/* stretch: the cards side by side in a row share one height, so their bottoms line up like the tiles' */
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: stretch; margin-bottom: var(--gap); }
 .two > * { min-width: 0; }
 .two > .card { margin-bottom: 0; } /* the grid gap and .two's own margin space the rows, so they stay 8px apart */
 .two-wide-left { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); } /* a modifier: class="two two-wide-left" */
